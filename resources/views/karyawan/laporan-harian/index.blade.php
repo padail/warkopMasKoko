@@ -70,6 +70,7 @@
                 ['Saldo tunai', $summary['net_cash'], 'text-[#26221E]'],
                 ['Saldo non-tunai', $summary['net_non_cash'], 'text-[#26221E]'],
                 ['Saldo bersih', $summary['net_total'], 'text-[#3B2A20]'],
+                ['Jumlah setoran harian', $summary['deposit_total'], 'text-[#237A57]'],
             ] as [$label, $amount, $color])
                 <article class="min-w-0 rounded-xl border border-[#E4DED6] bg-white p-3 sm:p-5">
                     <p class="text-xs font-medium leading-5 text-[#70685F] sm:text-sm">{{ $label }}</p>

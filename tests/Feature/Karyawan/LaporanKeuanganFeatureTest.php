@@ -108,6 +108,8 @@ test('all dates report totals only the signed-in employee cash and non-cash acti
         ->assertSee('Rp 17.000')
         ->assertSee('Rp 4.000')
         ->assertSee('Rp 13.000')
+        ->assertSee('Jumlah setoran harian')
+        ->assertSee('Rp 13.000')
         ->assertSee('RPT-EMP-CASH')
         ->assertSee('RPT-EMP-QRIS')
         ->assertDontSee('RPT-OTHER');
