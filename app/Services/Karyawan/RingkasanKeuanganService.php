@@ -21,7 +21,8 @@ class RingkasanKeuanganService
      *     net_non_cash: int,
      *     net_total: int,
      *     deposit_cash: int,
-     *     deposit_non_cash: int
+     *     deposit_non_cash: int,
+     *     deposit_total: int
      * }
      */
     public function forEmployee(int $userId, ?string $date = null): array
@@ -64,6 +65,7 @@ class RingkasanKeuanganService
             'net_total' => $netCash + $netNonCash,
             'deposit_cash' => max(0, $netCash),
             'deposit_non_cash' => max(0, $netNonCash),
+            'deposit_total' => max(0, $netCash) + max(0, $netNonCash),
         ];
     }
 }
